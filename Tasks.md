@@ -72,7 +72,6 @@
 - Mine Red Sand
 
 **HARD**
-- Mine an End Rod
 - Mine a Spawner
 - Mine a Turtle Egg
 - Mine a Sponge
@@ -220,6 +219,7 @@
 - Obtain a Name Tag
 - Obtain a Wither Skeleton Skull
 - Obtain a Bee Nest
+- Obtain an End Rod
 
 ## Kill Tasks
 **EASY**
