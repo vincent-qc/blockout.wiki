@@ -4,32 +4,42 @@ Welcome to the Blockout wiki!
 This page is currently under development
 
 # What is Blockout?
-Blockout is a lockout minigame that replicates a game played by [Smallant](https://www.youtube.com/c/Smallant/videos).<br>
-The goal of the game is to complete tasks against another team. The first team to reach 13 goals wins the game.<br>
+Blockout is an open source version of [Smallant's](https://www.youtube.com/c/Smallant/videos) lockout minigame.<br>
+The goal of the game is to race against another team to complete tasks.<br>
+Once a goal is completed, the other team cannot complete it.<br>
+The first team to reach 13 goals wins the game.<br>
 
-The tasks range can range from simply mining obsidian, to killing the ender dragon.<br>
-A full list of the tasks can be found TBD
+There are four difficulties of tasks, and they can range from mining obsidian to killing the ender dragon
+A full list of the tasks can be found [here](https://github.com/vincor-qc/blockout/wiki/Tasks)
 
 How to play
 -----------
-Grab some friends and log on to the server with the mod installed.<br>
-Refer to the [Commands page](https://github.com/vincor-qc/blockout/wiki/Commands) for setting teams and starting the game.<br>
+**IMPORTANT:** All players and the server must have the mod installed.<br>
 
-Once the game is started, open the GUI (the default keybing is `\`, but it can be chnaged).<br>
+Grab some friends and log on to the server.<br>
+Set the team of each player.<br>
+Set the rate that each difficulty of task appears (OPTIONAL)
+Start the game!
+
+*Refer to the [Commands page](https://github.com/vincor-qc/blockout/wiki/Commands) for setting teams and starting the game.*<br>
+
+Once the game is started, open the GUI (the default keybing is `\`, but it can be chnaged) to view the tasks.<br>
 
 ![GUI](https://github.com/vincor-qc/blockout/blob/main/docs/assets/screenshots/screenshot1.png)<br>
 
-Simply follow the tasks listed on the gui and complete them before the other team.<br>
+Complete them before the other team.<br>
+Some tasks are difficult, consider taking a break in between (players can log off anytime). However, do not shut off the server if you wish to retain the current tasks.<br>
 Have fun!
 
 # Installation
 - TODO
 
 # Commands
-The avabliable commands are listed below
+The basic commands are listed below
 
-- `lockoutStart`
-- `lockoutTeam <player> <team>`
+- `blockoutStart`
+- `blockoutTeam <player> <team>`
+- `blockoutDifficulty <easy> <medium> <hard> <expert>`
 
 For a more detailed version please refer to [Commands](https://github.com/vincor-qc/blockout/wiki/Commands)
 
