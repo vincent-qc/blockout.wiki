@@ -18,8 +18,8 @@ How to play
 
 Grab some friends and log on to the server.<br>
 Set the team of each player.<br>
-Set the rate that each difficulty of task appears (OPTIONAL).
-Start the game!
+Set the rate that each difficulty of task appears (OPTIONAL).<br>
+Start the game!<br>
 
 *Refer to the [Commands page](https://github.com/vincor-qc/blockout/wiki/Commands) for setting teams and starting the game.*<br>
 
