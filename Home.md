@@ -10,7 +10,7 @@ Once a goal is completed, the other team cannot complete it.<br>
 The first team to reach 13 goals wins the game.<br>
 
 There are four difficulties of tasks, and they can range from mining obsidian to killing the ender dragon
-A full list of the tasks can be found [here](https://github.com/vincor-qc/blockout/wiki/Tasks)
+A full list of the tasks can be found [here](https://github.com/vincor-qc/blockout/wiki/Tasks).
 
 How to play
 -----------
@@ -18,7 +18,7 @@ How to play
 
 Grab some friends and log on to the server.<br>
 Set the team of each player.<br>
-Set the rate that each difficulty of task appears (OPTIONAL)
+Set the rate that each difficulty of task appears (OPTIONAL).
 Start the game!
 
 *Refer to the [Commands page](https://github.com/vincor-qc/blockout/wiki/Commands) for setting teams and starting the game.*<br>
@@ -41,7 +41,7 @@ The basic commands are listed below
 - `blockoutTeam <player> <team>`
 - `blockoutDifficulty <easy> <medium> <hard> <expert>`
 
-For a more detailed version please refer to [Commands](https://github.com/vincor-qc/blockout/wiki/Commands)
+For a more detailed version please refer to [Commands](https://github.com/vincor-qc/blockout/wiki/Commands).
 
 # Contributing
-Please refer to [Contributing](https://github.com/vincor-qc/blockout/blob/main/CONTRIBUTING.mdhttps://github.com/vincor-qc/blockout/blob/main/CONTRIBUTING.md)
+Please refer to [Contributing](https://github.com/vincor-qc/blockout/blob/main/CONTRIBUTING.mdhttps://github.com/vincor-qc/blockout/blob/main/CONTRIBUTING.md).
