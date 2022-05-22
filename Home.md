@@ -12,8 +12,7 @@ The first team to reach 13 goals wins the game.<br>
 There are four difficulties of tasks, and they can range from mining obsidian to killing the ender dragon
 A full list of the tasks can be found [here](https://github.com/vincor-qc/blockout/wiki/Tasks).
 
-How to play
------------
+# How to play
 **IMPORTANT:** All players and the server must have the mod installed.<br>
 
 Grab some friends and log on to the server.<br>
