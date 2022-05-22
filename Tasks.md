@@ -205,7 +205,6 @@
 **HARD**
 - Obtain an Axolotl Bucket
 - Obtain a Netherite Ingot
-- Obtain a Lodestone
 - Obtain a Bottle of Dragon's Breath
 - Obtain an End Crystal
 - Obtain Ice
