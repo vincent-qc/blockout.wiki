@@ -1,4 +1,6 @@
 # Table of Contents
+**THE DIFFICULTY OF CERTAIN TASKS WERE MODIFIED AND NEW ONE WERE ADDED, SO THIS LIST IS CURRENTLY INCOMPLETE**
+
 - [Advancement Tasks](https://github.com/vincor-qc/blockout/wiki/Tasks#advancement-tasks)
 - [Mine Tasks](https://github.com/vincor-qc/blockout/wiki/Tasks#mining-tasks)
 - [Collection Tasks](https://github.com/vincor-qc/blockout/wiki/Tasks#collection-tasks)
