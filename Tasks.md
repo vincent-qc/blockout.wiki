@@ -1,13 +1,13 @@
 # Table of Contents
-- [Advancement Tasks]()
-- [Mine Tasks]()
-- [Collect Tasks]()
-- [Death Tasks]()
-- [Effect Tasks]()
-- [Eat Tasks]()
-- [Obtain Tasks]()
-- [Kill Tasks]()
-- [Opponent Tasks]()
+- [Advancement Tasks](https://github.com/vincor-qc/blockout/wiki/Tasks#advancement-tasks)
+- [Mine Tasks](https://github.com/vincor-qc/blockout/wiki/Tasks#mining-tasks)
+- [Collection Tasks](https://github.com/vincor-qc/blockout/wiki/Tasks#collection-tasks)
+- [Death Tasks](https://github.com/vincor-qc/blockout/wiki/Tasks#death-tasks)
+- [Effect Tasks](https://github.com/vincor-qc/blockout/wiki/Tasks#effect-tasks)
+- [Eat Tasks](https://github.com/vincor-qc/blockout/wiki/Tasks#eating-tasks)
+- [Obtain Tasks](https://github.com/vincor-qc/blockout/wiki/Tasks#obtain-tasks)
+- [Kill Tasks](https://github.com/vincor-qc/blockout/wiki/Tasks#kill-tasks)
+- [Opponent Tasks](https://github.com/vincor-qc/blockout/wiki/Tasks#opponent-obtains-tasks)
 
 ## Advancement Tasks
 **EASY**
