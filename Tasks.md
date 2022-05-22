@@ -24,7 +24,6 @@
 
 **MEDIUM**
 - Ride a boat with a goat
-- Visit all nether biomes
 - Fill a respawn anchor to the max
 - Ride a strider
 - Return to sender
@@ -44,6 +43,7 @@
 - Kill the ender dragon
 - Levitate fifty blocks
 - Pick up a full bee nest
+- Visit all nether biomes
 
 ## Mining Tasks
 **EASY**
