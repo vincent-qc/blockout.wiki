@@ -11,7 +11,7 @@ For development, they are found [here](https://github.com/vincor-qc/blockout/tre
 
 **Permissions:** Admin (3)<br>
 
-**Function:** The command starts the lockout game and generates the grid.<br>
+**Function:** The command starts the lockout game and generates the grid. This command cannot be run when the game is not stopped<br>
 
 ## Team Command
 **Syntax:** `blockoutTeam <player> <team>`<br>
@@ -33,3 +33,10 @@ For development, they are found [here](https://github.com/vincor-qc/blockout/tre
 **Permissions:** Admin (3)<br>
 
 **Function:** Sets the amount of times each task difficulty will appear. Will not automatically start/reset the game.<br>
+
+## Reset Command
+**Syntax:** `blockoutReset`<br>
+
+**Permissions:** Admin (3)<br>
+
+**Function:** Stops the game and resets every player's board.<br>
