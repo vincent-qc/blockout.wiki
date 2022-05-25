@@ -31,7 +31,11 @@ Some tasks are difficult, consider taking a break in between (players can log of
 Have fun!
 
 # Installation
-- TODO
+- Download [Forge](https://files.minecraftforge.net/net/minecraftforge/forge/) and [Java](https://www.oracle.com/java/technologies/downloads/)
+- Run the Forge Installer, and make sure to install a server.
+- Open the directory where the server was installed. Run the server and agree to the `eula.txt`.
+- Copy and paste this mod into the `mods` folder
+- Run the server, and have fun!
 
 # Commands
 The basic commands are listed below
